@@ -1,0 +1,40 @@
+{
+  "title": "ldwr",
+  "tagline": "",
+  "description": "",
+  "url": "https://ldwr.github.io",
+  "cname": "",
+  "lang": "en",
+  "github": "ldwr",
+  "titleSeparator": " ; ",
+  "recentCount": 5,
+
+  "nav": [
+    { "label": "blog", "href": "/blog/" },
+    { "label": "projects", "href": "/projects/" },
+    { "label": "about", "href": "/about/" }
+  ],
+
+  "footer": [
+    { "label": "github", "href": "https://github.com/ldwr" }
+  ],
+
+  "tags": {
+    "dev": "development",
+    "psych": "psychology"
+  },
+
+  "labels": {
+    "recent": "recent",
+    "allPosts": "all posts →",
+    "noPosts": "nothing here yet",
+    "newer": "newer →",
+    "older": "← older",
+    "tags": "tags",
+    "updated": "updated",
+    "archived": "archived",
+    "skip": "skip to content",
+    "contents": "contents",
+    "top": "↑ top"
+  }
+}
