@@ -17,7 +17,7 @@ I think I am a better programmer than I am, which weirdly motivates me to get a 
 
 - [Umbrella](https://github.com/ldwr/umbrella) A multi-use programming language designed to provide a fast, clean and intuitive way to program. I have just recently started Development on Umbrella, and will continue working on the project for the forseeable future.
 
-Honestly thats all the work I have available publicly, I have worked on a lot of small projects here and there over the years but they're not really worth noting.
+Honestly, thats all the work I have available publicly. I have worked on a lot of small projects here and there over the years but they're not really worth noting.
 
 **Contact me**
 
