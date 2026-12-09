@@ -13,7 +13,7 @@ I think I am a better programmer than I am, which weirdly motivates me to get a 
 
 **My work**
 
-- [Exile Launcher](https://github.com/foreverexile/ExileLauncher) A fast, lightweight, native Minecraft launcher built in Rust and co-developed with a very important friend group of mine; exile. See the [website](https://exiles.dev).
+- [Exile Launcher](https://github.com/foreverexile/ExileLauncher) A fast, lightweight, native Minecraft launcher/client built in Rust and co-developed with a very important friend group of mine; exile. See the [website](https://exiles.dev).
 
 - [Umbrella](https://github.com/ldwr/umbrella) A multi-paradigm programming language designed to provide a fast, clean and intuitive way to program. I have just recently started development on Umbrella, and will continue working on this project for the forseeable future.
 
