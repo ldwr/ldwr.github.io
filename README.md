@@ -1,3 +1,1 @@
-## [ldwr.github.io](https://ldwr.github.io)
-
-My website and blog.
+https://ldwr.github.io
