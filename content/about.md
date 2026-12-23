@@ -7,15 +7,12 @@ description: A bit about me.
 
 I am a self-taught programmer.\
 I like to write in C, Rust and Python.\
-I am currently doing my undergraduate degree in Psychology.\
-I like to boulder. Climbing is a very underrated primative activity, in my opinion.\
-I think I am a better programmer than I am, which weirdly motivates me to get a lot of difficult things done.
 
 **My work**
 
 - [Exile Launcher](https://github.com/foreverexile/ExileLauncher) A fast, lightweight, native Minecraft launcher/client built in Rust and co-developed with a very important friend group of mine; exile. See the [website](https://exiles.dev).
 
-Honestly, thats all the work I have available publicly right now. I have worked on a lot of small projects here and there over the years but they're not really worth noting.
+Thats all the work I have available publicly right now. I have worked on a lot of small projects here and there over the years but they're not worth noting.
 
 **Contact me**
 
